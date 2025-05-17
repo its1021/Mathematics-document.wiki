@@ -1,2 +1,2 @@
-[1.1. (Group | Ring | Field) Theory](Group_Ring_Field_Theory)   
-[1.2. Arithmetic](Arithmetic)
+# 1.1. (Group | Ring | Field) Theory
+# 1.2. Arithmetic
