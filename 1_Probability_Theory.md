@@ -12,16 +12,20 @@
 - *P*(*E*|*F*) = *P*(*E*)*P*(*F*) → *E* is independent of *F*
 ## 1.1 Random Variable
 #### Discrete RV
-- PMF(Probability Mass Faunction): For Discrete RV X *p*(*x*) = *P*(X=*x*)
-- E[*X*] = ∑ₓ*xp*(*x*)
-- Var(*X*) = E[(*X* - E[*X*])²] = E[*X*²] - E[*X*]²
-- X ~ Bern(p): X
-𝑋∼𝑁(𝜇,𝜎2)  X∼N(μ,σ 
+- PMF(Probability Mass Faunction): For Discrete RV 𝑋 𝑝(𝑥) = 𝑃(𝑋=𝑥)
+- E[𝑋] = ∑*ₓ*𝑥𝑝(𝑥)
+- Var(𝑋) = E[(*X* - E[*X*])²] = E[*X*²] - E[*X*]²
+
+
+## 1.2 Probability Distribution
+
+#### Discrete Probability Distribution
+- 𝑋∼Bern(𝑝): 
+- 𝑋∼Bin(𝑛,𝑝)
+- 𝑋∼𝑁(𝜇,𝜎2)  X∼N(μ,σ 
 2
  ): 정규 분포
 
-𝑋
-∼
 Bin
 (
 𝑛
@@ -41,3 +45,37 @@ Poisson(𝜆)∼Poisson(λ): 포아송 분포
 ## 1.3 Limit Theorems
 
 ## 1.4 Statistical Methodology
+
+
+𝑃
+(
+𝑋
+=
+𝑥
+)
+=
+𝑓
+(
+𝑥
+)
+P(X=x)=f(x)
+즉,
+
+𝑓
+(
+𝑥
+)
+f(x)는 확률 변수 
+𝑋
+X가 값 
+𝑥
+x를 가질 확률을 나타냄
+
+
+
+𝐸
+
+
+
+
+
