@@ -1,4 +1,4 @@
-# 1.0 
+# 1.0 Introduction
 ## Axioms of Probability
 - 0 ≤ *P*(*E*) ≤ 1
 - *P*(*s*) = 1
