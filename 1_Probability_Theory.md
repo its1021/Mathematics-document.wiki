@@ -2,7 +2,7 @@
 #### Axioms of Probability
 - 0 ≤ 𝑃(𝐸) ≤ 1
 - 𝑃(𝑆) = 1
-- For any sequence of mutually exclusive events 𝐸₁,𝐸₂,... 𝑃(∪𝐸ᵢ) = ∑𝑃(𝐸ᵢ)
+- For any sequence of mutually exclusive events $𝐸_1,𝐸_2,\dots 𝑃(\cup𝐸_𝑖) = \sum𝑃(𝐸_𝑖)$
 
 #### Propositions
 - 𝑃(𝑆) = 𝑃(𝐸 ∪ ￢𝐸) = 1
