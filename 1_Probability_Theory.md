@@ -12,8 +12,44 @@
 - *P*(*E*|*F*) = *P*(*E*)*P*(*F*) → *E* is independent of *F*
 
 ## 1.1 Random Variable
+#### Discrete RV
+- PMF(Probability Mass Faunction): For Discrete RV X *p*(*x*) = *P*(X=*x*)
+- E[*X*] = ∑ₓ*xp*(*x*)
+- Var(*X*) = E[(*X* - E[*X*])²] = E[*X*²] - E[*X*]²
 
 ## 1.2 Probability Distribution
+#### Discrete Probability Distribution
+- X ~ Bern(p): X
+𝑋
+∼
+𝑁
+(
+𝜇
+,
+𝜎
+2
+)
+X∼N(μ,σ 
+2
+ ): 정규 분포
+
+𝑋
+∼
+Bin
+(
+𝑛
+,
+𝑝
+)
+X∼Bin(n,p): 이항 분포
+
+𝑋
+∼
+Poisson(𝜆)∼Poisson(λ): 포아송 분포
+- Binomial RB
+#### Continuous Probability Distribution
+- 
+
 
 ## 1.3 Limit Theorems
 
