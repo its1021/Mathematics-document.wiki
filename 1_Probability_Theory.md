@@ -1,3 +1,6 @@
+
+*X*   
+_X_
 ## 1.0 Introduction
 #### Axioms of Probability
 - 0 ≤ _P_(_E_) ≤ 1   
