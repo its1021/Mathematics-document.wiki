@@ -41,7 +41,7 @@
 - - 𝑋∼𝑁(𝜇,𝜎2) 
 
 
-#### CDF(Cumulative Distribution Function): F(X)
+#### Cumulative Distribution Function: F(X)
 
 ## 1.3 Limit Theorems
 
