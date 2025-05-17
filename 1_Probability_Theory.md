@@ -1,8 +1,8 @@
 ## 1.0 Introduction
 #### Axioms of Probability
 - $0 ≤ P(E) ≤ 1$
-- $𝑃(𝑆) = 1$
-- For any sequence of mutually exclusive events $𝐸_1,𝐸_2,\dots$ → $𝑃(\cup𝐸_𝑖) = \sum𝑃(𝐸_𝑖)$
+- $P(S) = 1$
+- For any sequence of mutually exclusive events $E_1,E_2,\dots$ → $P(\cupE_i) = \sumP(E_i)$
 
 #### Propositions
 - $𝑃(𝑆) = 𝑃(𝐸 \cup ￢𝐸) = 1$
