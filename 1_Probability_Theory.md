@@ -13,7 +13,7 @@
 
 ## 1.1 Random Variable
 #### Discrete RV
-- PMF(Probability Mass Faunction): For Discrete RV 𝑋 𝑝(𝑥) = 𝑃(𝑋=𝑥)
+- PMF(Probability Mass Function): For Discrete RV 𝑋 𝑝(𝑥) = 𝑃(𝑋=𝑥)
 - E[𝑋] = ∑_{𝑥:𝑝(𝑥)>0} 𝑥𝑝(𝑥)
 - Var(𝑋) = E[(𝑋 - E[𝑋])²] = E[𝑋²] - E[𝑋]²
 
@@ -22,7 +22,6 @@
 
 
 ## 1.2 Probability Distribution
-
 #### Discrete Probability Distribution
 - 𝑋∼Bern(𝑝): 
 - 𝑋∼Bin(𝑛,𝑝)
