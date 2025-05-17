@@ -4,7 +4,7 @@
 - _P_(_s_) = 1
 - For any sequence of mutually exclusive events _E₁_,_E₂_,... _P_(∪_Eᵢ_) = ∑_P_(_Eᵢ_)
 #### Propositions
-- _P(S)_ = _P_(_E_ ∪ _￢E_) = 1
+- _P_(_S_)_ = _P_(_E_ ∪ _￢E_) = 1
 - *E* ⊂ *F* → *P*(*E*) ≤ *P*(*E*)
 - *P*(*E*₁ ∪ *E*₂ ∪ ... ∪ *E*ₙ) = ∑ᵢ₌₁ⁿ *P*(*E*ᵢ) + (-1)³∑_{i<r} *P*(*E*ᵢ*E*ᵣ) + (-1)⁴∑_{i<r<t} *P*(*E*ᵢ*E*ᵣ*E*ₜ) + ... + (-1)ⁿ⁺¹*P*(*E*₁*E*₂...*E*ₙ)
 #### Conditional Probability
