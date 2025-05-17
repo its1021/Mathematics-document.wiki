@@ -1,6 +1,6 @@
 ## 1.0 Introduction
 #### Axioms of Probability
-- 0 ≤ _P_(_E_) ≤ 1
+- _0_ ≤ _P_(_E_) ≤ 1
 - _P_(_s_) = 1
 - For any sequence of mutually exclusive events _E₁_,_E₂_,... _P_(∪_Eᵢ_) = ∑_P_(_Eᵢ_)
 #### Propositions
