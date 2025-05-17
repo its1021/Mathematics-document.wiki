@@ -2,11 +2,11 @@
 #### Axioms of Probability
 - 0 ≤ _P_(_E_) ≤ 1
 - _P_(_s_) = 1
-- For any sequence of mutually exclusive events _E₁_,_E₂_,... _P_(∪_Eᵢ_) = ∑_P_(_Eᵢ_)
+- For any sequence of mutually exclusive events _E_₁,_E_₂,... _P_(∪_E_ᵢ) = ∑_P_(_E_ᵢ)
 #### Propositions
 - _P_(_S_)_ = _P_(_E_ ∪ _￢E_) = 1
 - _E_ ⊂ _F_ → _P_(_E_) ≤ _P_(_E_)
-- _P_(_E₁_ ∪ _E₂_ ∪ ... ∪ _Eₙ_) = ∑ᵢ₌₁ⁿ _P_(_Eᵢ_) + (-1)³∑_{i<r} *P*(*E*ᵢ*E*ᵣ) + (-1)⁴∑_{i<r<t} *P*(*E*ᵢ*E*ᵣ*E*ₜ) + ... + (-1)ⁿ⁺¹*P*(*E*₁*E*₂...*E*ₙ)
+- _P_(_E_₁ ∪ _E_₂ ∪ ... ∪ _E_ₙ) = ∑ᵢ₌₁ⁿ _P_(_E_ᵢ) + (-1)³∑_{i<r} _P_(_E_ᵢ_E_ᵣ) + (-1)⁴∑_{i<r<t} _P_(_E_ᵢ_E_ᵣ_E_ₜ) + ... + (-1)ⁿ⁺¹_P_(_E_₁_E_₂..._E_ₙ)
 #### Conditional Probability
 - *P*(*E*|*F*) = *P*(*E**F*) / *P*(*F*) = *P*(*E**F*) / {*P*(*E**F*) + *P*(*E**￢F*)} = *P*(*F*|*E*)*P*(E) / {*P*(*E**F*) + *P*(*E**￢F*)}
 - *P*(*E*|*F*) = *P*(*E*)*P*(*F*) → *E* is independent of *F*
