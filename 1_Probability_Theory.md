@@ -1,6 +1,6 @@
 ## 1.0 Introduction
 #### Axioms of Probability
-- 0 ≤ *P*(*E*) ≤ 1
+- 0 ≤ _P_(_E_) ≤ 1
 - *P*(*s*) = 1
 - For any sequence of mutually exclusive events *E*₁,*E*₂,... *P*(∪*E*ᵢ) = ∑*P*(*E*ᵢ)
 #### Propositions
