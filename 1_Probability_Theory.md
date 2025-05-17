@@ -24,8 +24,8 @@
 ## 1.2 Probability Distribution
 #### Discrete Probability Distribution
 - 𝑋∼Bern(𝑝)
-- - X;
-- - parameter
+   - X;
+   - parameter
 - 𝑋∼Bin(𝑛,𝑝)
 - 𝑋∼Poisson(𝜆)∼Poisson(λ)
 
