@@ -1,12 +1,12 @@
 ## 1.0 Introduction
 #### Axioms of Probability
-- 0 ≤ 𝑃(𝐸) ≤ 1
-- 𝑃(𝑆) = 1
+- $0 ≤ 𝑃(𝐸) ≤ 1$
+- $𝑃(𝑆) = 1$
 - For any sequence of mutually exclusive events $𝐸_1,𝐸_2,\dots$ → $𝑃(\cup𝐸_𝑖) = \sum𝑃(𝐸_𝑖)$
 
 #### Propositions
 - $𝑃(𝑆) = 𝑃(𝐸 \cup ￢𝐸) = 1$
-- 𝐸 ⊂ 𝐹 → 𝑃(𝐸) ≤ 𝑃(𝐹)
+- $𝐸 ⊂ 𝐹 → 𝑃(𝐸) ≤ 𝑃(𝐹)$
 - 𝑃($𝐸_1 \cup 𝐸_2 \cup \dots \cup 𝐸_𝑛$) = $\sum_{𝑖=1}^{𝑛}$𝑃($𝐸_𝑖$) + $(-1)^3\sum_{𝑖<𝑗}$𝑃($𝐸_𝑖𝐸_𝑗$) + $(-1)^4\sum_{𝑖<𝑗<𝑘}$𝑃($𝐸_𝑖𝐸_𝑗𝐸_𝑘$) + $\dots$ + $(-1)^𝑛+1$𝑃($𝐸_1𝐸_2\dots𝐸_𝑛$)
 
 
