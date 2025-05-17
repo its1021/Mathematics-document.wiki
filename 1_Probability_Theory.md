@@ -12,7 +12,7 @@
 
 #### Conditional Probability
 - $𝑃(𝐸|𝐹) = \frac{𝑃(𝐸𝐹)}{𝑃(𝐹)} = \frac{𝑃(𝐸𝐹)}{𝑃(𝐸𝐹) + 𝑃(𝐸￢𝐹)} = \frac{𝑃(𝐹|𝐸)𝑃(𝐸)}{𝑃(𝐸𝐹) + 𝑃(𝐸￢𝐹)}$
-- 𝑃(𝐸|𝐹) = 𝑃(𝐸)𝑃(𝐹) → 𝐸 is independent of 𝐹
+- $𝑃(𝐸|𝐹) = 𝑃(𝐸)𝑃(𝐹)$ → 𝐸 is independent of 𝐹
 
 
 
