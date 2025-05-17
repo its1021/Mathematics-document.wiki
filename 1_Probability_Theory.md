@@ -30,12 +30,12 @@
 #### Discrete Probability Distribution
 | Distribution       | $X$ Counts                        | $p(x)$                                      | Values of $x$          | $E[X]$             | $Var(X)$                    |
 |--------------------|----------------------------------|---------------------------------------------|------------------------|---------------------|-------------------------------|
-| Bernoulli: 𝑋∼Ber$(p)$| Probability of Bernoulli Trial(success, failure)        | $\ p^x (1 - p)^{1 - x}$                     | $𝑥 = 0,1$             | $𝑝$                  | $\𝑝(𝑝-1)$ |
-| Binomial: 𝑋∼B$(n,p)$ | Number of successes in $n$ trials| $\binom{n}{x} p^x (1 - p)^{n - x}$          | $x = 0,1,\dots,n$      | $np$                | $𝑛𝑝(1 - 𝑝)$                   |
-| Poisson: 𝑋∼Poi$(λ)$  | Number of arrivals               | $\frac{e^{-\lambda} \lambda^x}{x!}$         | $x = 0,1,2,\dots$      | $\lambda$           | $\lambda$                     |
-| Geometric: 𝑋∼Geo$(p)$| Trials to 1st success            | $(1 - p)^{x - 1} p$                         | $x = 1,2,\dots$        | $\frac{1}{p}$       | $\frac{1 - p}{p^2}$           |
-| Negative Binomial: 𝑋∼NB$(r,p)$| Trials to $𝑟$-th success| $\binom{x - 1}{r - 1} (1 - p)^{x - r} p^r$   | $x ≥ r$                | $\frac{r}{p}$       | $\frac{r(1 - p)}{p^2}$        |
-| Hypergeometric: 𝑋∼Hypergeo$(n,N,m)$| Sample without replacement   | $\frac{\binom{m}{x} \binom{N - m}{n - x}}{\binom{N}{n}}$ | $n \frac{nm}{N}$ | $\frac{nm(N - m)(N - n)}{N^2(N - 1)}$ |
+| Bernoulli: 𝑋∼Ber(𝑝)| Probability of Bernoulli Trial(success, failure)        | $\ p^x (1 - p)^{1 - x}$ | $𝑥 = 0,1$ -        | $p$                  | $\p(1 - p)$ |
+| Binomial: 𝑋∼B(𝑛,𝑝)$ | Number of successes in $n$ trials| $\binom{n}{x} p^x (1 - p)^{n - x}$          | $x = 0,1,\dots,n$      | $np$                | $np(1 - p)$                   |
+| Poisson: 𝑋∼Poi(λ)  | Number of arrivals               | $\frac{e^{-\lambda} \lambda^x}{x!}$         | $x = 0,1,2,\dots$      | $\lambda$           | $\lambda$                     |
+| Geometric: 𝑋∼Geo(𝑝)| Trials to 1st success            | $(1 - p)^{x - 1} p$                         | $x = 1,2,\dots$        | $\frac{1}{p}$       | $\frac{1 - p}{p^2}$           |
+| Negative Binomial: 𝑋∼NB(𝑟,𝑝)| Trials to $𝑟$-th success| $\binom{x - 1}{r - 1} (1 - p)^{x - r} p^r$   | $x ≥ r$                | $\frac{r}{p}$       | $\frac{r(1 - p)}{p^2}$        |
+| Hypergeometric: 𝑋∼Hypergeo(𝑛,𝑁,𝑚)| Sample without replacement   | $\frac{\binom{m}{x} \binom{N - m}{n - x}}{\binom{N}{n}}$ | $n \frac{nm}{N}$ | $\frac{nm(N - m)(N - n)}{N^2(N - 1)}$ |
 
 #### Continuous Probability Distribution
 - - 𝑋∼𝑁(𝜇,𝜎2) 
