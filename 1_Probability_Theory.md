@@ -1,27 +1,20 @@
-
-*X*   
-_X_
 ## 1.0 Introduction
 #### Axioms of Probability
-- 0 ≤ _P_(_E_) ≤ 1   
-- _P_(_S_) = 1   
-- For any sequence of mutually exclusive events _E_₁, _E_₂,... _P_(∪ᵢ_E_ᵢ) = ∑ᵢ_P_(_E_ᵢ)   
-#### Propositions   
-- _P_(_S_) = _P_(_E_ ∪ _￢E_) = 1   
-- _E_ ⊂ _F_ → _P_(_E_) ≤ _P_(_E_)   
-- _P_(_E_₁ ∪ _E_₂ ∪ ... ∪ _E_ₙ) = ∑ᵢ₌₁ⁿ _P_(_E_ᵢ) + (-1)³∑\_{i<r} _P_(_E_ᵢ_E_ᵣ) + (-1)⁴∑\_{i<r<t} _P_(_E_ᵢ_E_ᵣ_E_ₜ) + ... + (-1)ⁿ⁺¹_P_(_E_₁_E_₂..._E_ₙ)   
+- 0 ≤ *P*(*E*) ≤ 1
+- *P*(*s*) = 1
+- For any sequence of mutually exclusive events *E*₁,*E*₂,... *P*(∪*E*ᵢ) = ∑*P*(*E*ᵢ)
+#### Propositions
+- *P*(*S*) = *P*(*E* ∪ *￢E*) = 1
+- *E* ⊂ *F* → *P*(*E*) ≤ *P*(*E*)
+- *P*(*E*₁ ∪ *E*₂ ∪ ... ∪ *E*ₙ) = ∑ᵢ₌₁ⁿ *P*(*E*ᵢ) + (-1)³∑_{i<r} *P*(*E*ᵢ*E*ᵣ) + (-1)⁴∑_{i<r<t} *P*(*E*ᵢ*E*ᵣ*E*ₜ) + ... + (-1)ⁿ⁺¹*P*(*E*₁*E*₂...*E*ₙ)
 #### Conditional Probability
 - *P*(*E*|*F*) = *P*(*E**F*) / *P*(*F*) = *P*(*E**F*) / {*P*(*E**F*) + *P*(*E**￢F*)} = *P*(*F*|*E*)*P*(E) / {*P*(*E**F*) + *P*(*E**￢F*)}
 - *P*(*E*|*F*) = *P*(*E*)*P*(*F*) → *E* is independent of *F*
-
 ## 1.1 Random Variable
 #### Discrete RV
 - PMF(Probability Mass Faunction): For Discrete RV X *p*(*x*) = *P*(X=*x*)
 - E[*X*] = ∑ₓ*xp*(*x*)
 - Var(*X*) = E[(*X* - E[*X*])²] = E[*X*²] - E[*X*]²
-
-## 1.2 Probability Distribution
-#### Discrete Probability Distribution
 - X ~ Bern(p): X
 𝑋
 ∼
