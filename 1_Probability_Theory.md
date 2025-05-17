@@ -11,14 +11,14 @@
 
 
 #### Conditional Probability
-- $𝑃(𝐸|𝐹) = \frac{𝑃(𝐸𝐹)}{𝑃(𝐹)} = \frac{𝑃(𝐸𝐹)}{𝑃(𝐸𝐹) + 𝑃(𝐸￢𝐹)} = \frac{𝑃(𝐹|𝐸)𝑃(𝐸)}{𝑃(𝐸𝐹) + 𝑃(𝐸￢𝐹)}$
-- $𝑃(𝐸|𝐹) = 𝑃(𝐸)𝑃(𝐹)$ → 𝐸 is independent of 𝐹
+- $P(E|F) = \frac{P(EF)}{P(F)} = \frac{P(EF)}{P(EF) + P(EF^c)} = \frac{P(F|E)P(E)}{P(EF) + P(EF^c)}$
+- $P(E|F) = P(E)P(F) → E$ is independent of $F$
 
 
 
 ## 1.1 Random Variable
 #### Discrete RV
-- PMF(Probability Mass Function): $𝑝(𝑥) = 𝑃(𝑋=𝑥)$
+- PMF(Probability Mass Function): $p(x) = P(X=x)$
 - $E[𝑋] = \sum_{𝑥:𝑝(𝑥)>0}𝑥𝑝(𝑥)$
 - $Var(𝑋) = E[(𝑋 - E[𝑋])^2] = E[𝑋^2] - E[𝑋]^2$
 
