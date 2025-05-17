@@ -28,20 +28,20 @@
 
 ## 1.2 Probability Distribution
 #### Discrete Probability Distribution
-| Distribution       | 𝑋 Counts                        | $𝑝(𝑥)$                                      | Values of $𝑥$          | $E[𝑋]$             | $Var(X)$                    |
+| Distribution       | $X$ Counts                        | $p(x)$                                      | Values of $x$          | $E[X]$             | $Var(X)$                    |
 |--------------------|----------------------------------|---------------------------------------------|------------------------|---------------------|-------------------------------|
-| Bernoulli: $X~Ber(p)$| Probability of Bernoulli Trial(success, failure)        | $\ 𝑝^𝑥 (1 - 𝑝)^{1 - 𝑥}$                     | $𝑥 = 0,1$             | $𝑝$                  | $\𝑝(𝑝-1)$ |
-| Binomial: 𝑋∼B(𝑛,𝑝) | Number of successes in $n$ trials| $\binom{𝑛}{𝑥} 𝑝^𝑥 (1 - 𝑝)^{𝑛 - 𝑥}$          | $𝑥 = 0,1,\dots,𝑛$      | $𝑛𝑝$                | $𝑛𝑝(1 - 𝑝)$                   |
-| Poisson: 𝑋∼Poi(λ)  | Number of arrivals               | $\frac{e^{-\lambda} \lambda^𝑥}{𝑥!}$         | $𝑥 = 0,1,2,\dots$      | $\lambda$           | $\lambda$                     |
-| Geometric: 𝑋∼Geo(𝑝)| Trials to 1st success            | $(1 - 𝑝)^{𝑥 - 1} 𝑝$                         | $𝑥 = 1,2,\dots$        | $\frac{1}{𝑝}$       | $\frac{1 - 𝑝}{𝑝^2}$           |
-| Negative Binomial: 𝑋∼NB(𝑟,𝑝)| Trials to $𝑟$-th success| $\binom{𝑥 - 1}{𝑟 - 1} (1 - 𝑝)^{𝑥 - 𝑟} p^k$  | $𝑥 ≥ 𝑟$                | $\frac{𝑟}{𝑝}$       | $\frac{𝑟(1 - 𝑝)}{𝑝^2}$        |
-| Hypergeometric: 𝑋∼Hypergeo(𝑛,𝑁,𝑚)| Sample without replacement   | $\frac{\binom{𝑚}{𝑥} \binom{𝑁 - 𝑚}{𝑛 - 𝑥}}{\binom{𝑁}{𝑛}}$ | $n \frac{𝑛𝑚}{𝑁}$ | $\frac{𝑛𝑚(𝑁 - 𝑚)(𝑁 - 𝑛)}{𝑁^2(𝑁 - 1)}$ |
+| Bernoulli: 𝑋∼Ber$(p)$| Probability of Bernoulli Trial(success, failure)        | $\ p^x (1 - p)^{1 - x}$                     | $𝑥 = 0,1$             | $𝑝$                  | $\𝑝(𝑝-1)$ |
+| Binomial: 𝑋∼B$(n,p)$ | Number of successes in $n$ trials| $\binom{n}{x} p^x (1 - p)^{n - x}$          | $x = 0,1,\dots,n$      | $np$                | $𝑛𝑝(1 - 𝑝)$                   |
+| Poisson: 𝑋∼Poi$(λ)$  | Number of arrivals               | $\frac{e^{-\lambda} \lambda^x}{x!}$         | $x = 0,1,2,\dots$      | $\lambda$           | $\lambda$                     |
+| Geometric: 𝑋∼Geo$(p)$| Trials to 1st success            | $(1 - p)^{x - 1} p$                         | $x = 1,2,\dots$        | $\frac{1}{p}$       | $\frac{1 - p}{p^2}$           |
+| Negative Binomial: 𝑋∼NB$(r,p)$| Trials to $𝑟$-th success| $\binom{x - 1}{r - 1} (1 - p)^{x - r} p^r$   | $x ≥ r$                | $\frac{r}{p}$       | $\frac{r(1 - p)}{p^2}$        |
+| Hypergeometric: 𝑋∼Hypergeo$(n,N,m)$| Sample without replacement   | $\frac{\binom{m}{x} \binom{N - m}{n - x}}{\binom{N}{n}}$ | $n \frac{nm}{N}$ | $\frac{nm(N - m)(N - n)}{N^2(N - 1)}$ |
 
 #### Continuous Probability Distribution
 - - 𝑋∼𝑁(𝜇,𝜎2) 
 
 
-#### CDF(Cumulative Distribution Function): 𝐹(𝑋)
+#### CDF(Cumulative Distribution Function): F(X)
 
 ## 1.3 Limit Theorems
 
