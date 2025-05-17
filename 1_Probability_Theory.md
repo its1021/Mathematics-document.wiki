@@ -1,11 +1,12 @@
-# 1.0 Propositions
+# 1.0 
+## Propositions
 - *P*(*S*) = *P*(*E* ∪ *￢E*) = 1
 - *E* ⊂ *F* → *P*(*E*) ≤ *P*(*E*)
-- *P*(*E*1 ∪ *E*2 ∪ ... ∪ *E*n) = (i:i≤n)∑*P*(*E*i) + (-1)³ * (i<j)∑*P*(*E*i*E*j) + (-1)⁴ * (i<j<k)∑*P*(*E*i*E*j*E*k) + ...
+- *P*(*E*₁ ∪ *E*₂ ∪ ... ∪ *E*ₙ) = ∑ᵢ₌₁ⁿ *P*(*E*ᵢ) + (-1)³ * ∑_{i<r} *P*(*E*ᵢ*E*ᵣ) + (-1)⁴ * ∑_{i<r<t} *P*(*E*ᵢ*E*ᵣ*E*ₜ) + ... + (-1)ⁿ⁺¹ * *P*(*E*₁*E*₂...*E*ₙ)
 
 # 1.1 Random Variable
 
-
+ᵢ₌₁ⁿ
 
 # 1.2 Probability Distribution
 
