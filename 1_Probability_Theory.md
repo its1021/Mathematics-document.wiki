@@ -23,11 +23,21 @@
 
 ## 1.2 Probability Distribution
 #### Discrete Probability Distribution
-- 𝑋∼Bern(𝑝)
-   - X;
-   - parameter
-- 𝑋∼Bin(𝑛,𝑝)
-- 𝑋∼Poisson(𝜆)∼Poisson(λ)
+- 𝑋∼Bern(𝑝):𝑝(success probability)
+- 𝑋∼Bin(𝑛,𝑝): 𝑛(number of trials), 𝑝(success probability)
+- 𝑋∼Poisson(λ): 
+- 𝑋∼Geo(λ): 
+- 𝑋∼Poisson(λ): 
+- 𝑋∼Poisson(λ): 
+
+| Distribution       | X Counts                        | $p(x)$                                      | Values of $X$         | $E(x)$             | $V(x)$                       |
+|--------------------|----------------------------------|---------------------------------------------|------------------------|---------------------|-------------------------------|
+| Discrete Uniform   | Outcomes that are equally likely | $\frac{1}{b - a + 1}$                       | $a \leq x \leq b$      | $\frac{b + a}{2}$   | $\frac{(b - a + 1)^2 - 1}{12}$ |
+| Binomial           | Number of successes in $n$ trials| $\binom{n}{x} p^x (1 - p)^{n - x}$          | $x = 0,1,\dots,n$      | $np$               | $np(1 - p)$                   |
+| Poisson            | Number of arrivals               | $\frac{e^{-\lambda} \lambda^x}{x!}$         | $x = 0,1,2,\dots$      | $\lambda$           | $\lambda$                     |
+| Geometric          | Trials to 1st success            | $(1 - p)^{x - 1} p$                          | $x = 1,2,\dots$        | $\frac{1}{p}$       | $\frac{1 - p}{p^2}$           |
+| Negative Binomial  | Trials to $k$-th success         | $\binom{x - 1}{k - 1} (1 - p)^{x - k} p^k$  | $x = k, k+1,\dots$     | $\frac{k}{p}$       | $\frac{k(1 - p)}{p^2}$        |
+| Hypergeometric     | Sample with no replacement       | $\frac{\binom{M}{x} \binom{N - M}{n - x}}{\binom{N}{n}}$ | See notes | $n \frac{M}{N}$ | $\frac{nM(N - M)(N - n)}{N^2(N - 1)}$ |
 
 #### Continuous Probability Distribution
 - - 𝑋∼𝑁(𝜇,𝜎2) 
