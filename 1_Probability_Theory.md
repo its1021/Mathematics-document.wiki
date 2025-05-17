@@ -1,12 +1,12 @@
 ## 1.0 Introduction
 #### Axioms of Probability
-- 0 ≤ _P_(_E_) ≤ 1
-- _P_(_s_) = 1
-- For any sequence of mutually exclusive events _E_₁,_E_₂,... _P_(∪_E_ᵢ) = ∑_P_(_E_ᵢ)
-#### Propositions
-- _P_(_S_) = _P_(_E_ ∪ _￢E_) = 1
-- _E_ ⊂ _F_ → _P_(_E_) ≤ _P_(_E_)
-- _P_(_E_₁ ∪ _E_₂ ∪ ... ∪ _E_ₙ) = ∑ᵢ₌₁ⁿ _P_(_E_ᵢ) + (-1)³∑\_{i<r} _P_(_E_ᵢ_E_ᵣ) + (-1)⁴∑\_{i<r<t} _P_(_E_ᵢ_E_ᵣ_E_ₜ) + ... + (-1)ⁿ⁺¹_P_(_E_₁_E_₂..._E_ₙ)
+- 0 ≤ _P_(_E_) ≤ 1   
+- _P_(_s_) = 1   
+- For any sequence of mutually exclusive events _E_₁,_E_₂,... _P_(∪_E_ᵢ) = ∑_P_(_E_ᵢ)   
+#### Propositions   
+- _P_(_S_) = _P_(_E_ ∪ _￢E_) = 1   
+- _E_ ⊂ _F_ → _P_(_E_) ≤ _P_(_E_)   
+- _P_(_E_₁ ∪ _E_₂ ∪ ... ∪ _E_ₙ) = ∑ᵢ₌₁ⁿ _P_(_E_ᵢ) + (-1)³∑\_{i<r} _P_(_E_ᵢ_E_ᵣ) + (-1)⁴∑\_{i<r<t} _P_(_E_ᵢ_E_ᵣ_E_ₜ) + ... + (-1)ⁿ⁺¹_P_(_E_₁_E_₂..._E_ₙ)   
 #### Conditional Probability
 - *P*(*E*|*F*) = *P*(*E**F*) / *P*(*F*) = *P*(*E**F*) / {*P*(*E**F*) + *P*(*E**￢F*)} = *P*(*F*|*E*)*P*(E) / {*P*(*E**F*) + *P*(*E**￢F*)}
 - *P*(*E*|*F*) = *P*(*E*)*P*(*F*) → *E* is independent of *F*
