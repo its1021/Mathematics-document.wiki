@@ -18,9 +18,9 @@
 
 ## 1.1 Random Variable
 #### Discrete RV
-- PMF(Probability Mass Function): For Discrete RV 𝑋 𝑝(𝑥) = 𝑃(𝑋=𝑥)
-- E[𝑋] = ∑_{𝑥:𝑝(𝑥)>0} 𝑥𝑝(𝑥)
-- Var(𝑋) = E[(𝑋 - E[𝑋])²] = E[𝑋²] - E[𝑋]²
+- PMF(Probability Mass Function): $𝑝(𝑥) = 𝑃(𝑋=𝑥)$
+- $E[𝑋] = \sum_{𝑥:𝑝(𝑥)>0}𝑥𝑝(𝑥)$
+- $Var(𝑋) = E[(𝑋 - E[𝑋])^2] = E[𝑋^2] - E[𝑋]^2$
 
 #### Continuous RV
 - PDF(Probability Density Function): For Discrete RV 𝑋 ∫_a^b 𝑓(𝑥) = 𝑃(a≤𝑋≤b)   
