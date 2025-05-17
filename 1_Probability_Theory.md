@@ -30,7 +30,7 @@
 #### Discrete Probability Distribution
 | Distribution       | 𝑋 Counts                        | $𝑝(𝑥)$                                      | Values of $𝑥$          | $E[𝑋]$             | $Var(𝑋)$                    |
 |--------------------|----------------------------------|---------------------------------------------|------------------------|---------------------|-------------------------------|
-| Bernoulli: 𝑋∼Ber(𝑝)| Result of Bernoulli Trial        | $\ 𝑝^𝑥 (1 - 𝑝)^{1 - 𝑥}$                     | $𝑥 = 0,1$             | $𝑝$                  | $\𝑝(𝑝-1)$ |
+| Bernoulli: 𝑋∼Ber(𝑝)| Probability of Bernoulli Trial(success, failure)        | $\ 𝑝^𝑥 (1 - 𝑝)^{1 - 𝑥}$                     | $𝑥 = 0,1$             | $𝑝$                  | $\𝑝(𝑝-1)$ |
 | Binomial: 𝑋∼B(𝑛,𝑝) | Number of successes in $n$ trials| $\binom{𝑛}{𝑥} 𝑝^𝑥 (1 - 𝑝)^{𝑛 - 𝑥}$          | $𝑥 = 0,1,\dots,𝑛$      | $𝑛𝑝$                | $𝑛𝑝(1 - 𝑝)$                   |
 | Poisson: 𝑋∼Poi(λ)  | Number of arrivals               | $\frac{e^{-\lambda} \lambda^𝑥}{𝑥!}$         | $𝑥 = 0,1,2,\dots$      | $\lambda$           | $\lambda$                     |
 | Geometric: 𝑋∼Geo(𝑝)| Trials to 1st success            | $(1 - 𝑝)^{𝑥 - 1} 𝑝$                         | $𝑥 = 1,2,\dots$        | $\frac{1}{𝑝}$       | $\frac{1 - 𝑝}{𝑝^2}$           |
