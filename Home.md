@@ -5,3 +5,8 @@ Welcome to the Mathematics-Document wiki!
 [2. Linear Algebra](Linear_Algebra)
 
 # Geometry
+
+# Analysis
+
+# Probability & Statistics
+
