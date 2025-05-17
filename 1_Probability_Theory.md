@@ -35,7 +35,7 @@
 | Poisson<br>𝑋∼Poi(λ)   | Number of arrivals<br>$x = 0,1,2,\dots$    | $\frac{e^{-\lambda} \lambda^x}{x!}$       | $\lambda$    | $\lambda$          |
 | Geometric<br>𝑋∼Geo(𝑝) | Trials to 1st success<br>$x = 1,2,\dots$   | $(1 - p)^{x - 1} p$                       | $\frac{1}{p}$ | $\frac{1 - p}{p^2}$ |
 | Negative Binomial<br>𝑋∼NB(𝑟,𝑝)| Trials to $𝑟$-th success<br>$x ≥ r$ | $\binom{x - 1}{r - 1} (1 - p)^{x - r} p^r$ | $\frac{r}{p}$ | $\frac{r(1 - p)}{p^2}$ |
-| Hypergeometric<br>𝑋∼Hypergeo(𝑛,𝑁,𝑚)| Sample without replacement<br>min($X$) = max($0,n−(N−m)$)<br>max($X$) = min($n,m$) | $\frac{\binom{m}{x} \binom{N - m}{n - x}}{\binom{N}{n}}$ | $n \frac{nm}{N}$   | $\frac{nm(N - m)(N - n)}{N^2(N - 1)}$ |
+| Hypergeometric<br>𝑋∼Hypergeo(𝑛,𝑁,𝑚)| Sample without replacement<br>min($X$) = max(0,$n−(N−m)$)<br>max($X$) = min($n,m$) | $\frac{\binom{m}{x} \binom{N - m}{n - x}}{\binom{N}{n}}$ | $n \frac{nm}{N}$   | $\frac{nm(N - m)(N - n)}{N^2(N - 1)}$ |
 
 #### Continuous Probability Distribution
 - - 𝑋∼𝑁(𝜇,𝜎2) 
