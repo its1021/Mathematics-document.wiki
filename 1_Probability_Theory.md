@@ -1,5 +1,7 @@
 # 1.0 Propositions
-*P*(*S*) = *P*(*E*∪*￢E*) = 
+- *P*(*S*) = *P*(*E* ∪ *￢E*) = 1
+- *E* ⊂ *F* → *P*(*E*) ≤ *P*(*E*)&nbsp;ㅈ
+
 
 # 1.1 Random Variable
 
