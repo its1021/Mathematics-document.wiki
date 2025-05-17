@@ -7,7 +7,7 @@
 #### Propositions
 - $P(S) = P(E \cup E^c) = 1$
 - $E ⊂ F → P(E) ≤ P(F)$
-- $P(E_1 \cup E_2 \cup \dots \cup E_n) = \sum_{i=1}^{n}P(E_i) + (-1)^3\sum_{i<j}P(E_iE_j) + (-1)^4\sum_{i<j<k}P(E_iE_jE_k) + \dots + (-1)^n+1P(E_1E_2\dots$$E_n)$
+- $P(E_1 \cup E_2 \cup \dots \cup E_n) = \sum_{i=1}^{n}P(E_i) + (-1)^3\sum_{i<j}P(E_iE_j) + (-1)^4\sum_{i<j<k}P(E_iE_jE_k) + \dots +$ (-1)^n+1P(E_1E_2\dotsE_n)
 
 
 #### Conditional Probability
