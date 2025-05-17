@@ -2,7 +2,7 @@
 #### Axioms of Probability
 - $0 ≤ P(E) ≤ 1$
 - $P(S) = 1$
-- For any sequence of mutually exclusive events $E_1,E_2,\dots$ → $P(\cupE_i) = \sumP(E_i)$
+- For any sequence of mutually exclusive events $E_1,E_2,\dots → P(\cupE_i) = \sumP(E_i)$
 
 #### Propositions
 - $P(S) = P(E \cup E^c) = 1$
