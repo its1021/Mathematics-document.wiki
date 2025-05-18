@@ -12,9 +12,9 @@ Welcome to the Mathematics-Document wiki!
 # Discrete Mathematics
 [1. Mathematical Logic](1_Mathmatical_Logic)    
 [2. Automata Theory](2_Automata_Theory)
-[3. Combinatorics]
-[4. Graph Theory]
-[5. Number Theory]
+[3. Combinatorics](3_Combinatorics)
+[4. Graph Theory](4_Graph Theory)
+[5. Number Theory](5_Number Theory)
 
 
 
