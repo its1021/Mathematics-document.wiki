@@ -1,5 +1,5 @@
 ## Combinational | Sequential Logic
 
-## FSM(Finite-State Machine)
+## Finite Automata(FSM:Finite State Machine)
 
-## Pushdown
+## Pushdown Automata(PDA)
