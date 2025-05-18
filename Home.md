@@ -10,7 +10,7 @@ Welcome to the Mathematics-Document wiki!
 
 
 # Discrete Mathematics
-[1. Mathematical Logic](1_Mathmatical_Logic)
+[1. Mathematical Logic](1_Mathmatical_Logic)    
 [2. Automata Theory](Automata_Theory)
 > Finite Automata(FSM:Finite State Machine)   
 > Pushdown Automata(PDA)   
