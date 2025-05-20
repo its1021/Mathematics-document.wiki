@@ -40,13 +40,13 @@ Deviation
 |----------------------|---------------------------------------------|---------------------------------------------|---------------|-------------------| 
 | Bernoulli<br>𝑋∼Ber(𝑝) | Result of Bernoulli Trial<br>$x$ = 0(failure),1(success) | $\ p^x (1 - p)^{1 - x}$     | $p$          | $p(1 - p)$        |
 | Binomial<br>𝑋∼B(𝑛,𝑝) | Number of successes in $n$ trials<br>$x≤n$ | $\binom{n}{x} p^x (1 - p)^{n - x}$        | $np$         | $np(1 - p)$       |
-| Poisson<br>𝑋∼Poi(λ)   | Number of arrivals<br>$x = 0,1,2,\dots$    | $\frac{e^{-\lambda} \lambda^x}{x!}$       | $\lambda$    | $\lambda$          |
+| Poisson<br>𝑋∼Pois(λ)   | Number of arrivals<br>$x = 0,1,2,\dots$    | $\frac{e^{-\lambda} \lambda^x}{x!}$       | $\lambda$    | $\lambda$          |
 | Geometric<br>𝑋∼Geo(𝑝) | Trials to 1st success<br>$x = 1,2,\dots$   | $(1 - p)^{x - 1} p$                       | $\frac{1}{p}$ | $\frac{1 - p}{p^2}$ |
 | Negative Binomial<br>𝑋∼NB(𝑟,𝑝)| Trials to $𝑟$-th success<br>$x ≥ r$ | $\binom{x - 1}{r - 1} (1 - p)^{x - r} p^r$ | $\frac{r}{p}$ | $\frac{r(1 - p)}{p^2}$ |
 | Hypergeometric<br>𝑋∼Hypergeo(𝑛,𝑁,𝑚)| Sample without replacement<br>min(𝑥) = max(0,𝑛−(𝑁 - 𝑚))<br>max(𝑥) = min(𝑛,𝑚) | $\frac{\binom{m}{x} \binom{N - m}{n - x}}{\binom{N}{n}}$ | $\frac{nm}{N}$   | $\frac{nm(N - m)(N - n)}{N^2(N - 1)}$ |
 
 - Ber(𝑝) = B($1$,𝑝)
-- B(𝑛,𝑝) ≈ Poi(λ) iff $n → ∞, p → 0, np → λ$ 
+- B(𝑛,𝑝) ≈ Pois(λ) iff $n → ∞$, $p → 0$, $np → λ$ 
 - Geo(𝑝) = NB($1$,𝑝)
 
 ### Continuous Probability Distribution
