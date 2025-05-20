@@ -46,7 +46,7 @@ Deviation
 | Hypergeometric<br>𝑋∼Hypergeo(𝑛,𝑁,𝑚)| Sample without replacement<br>min(𝑥) = max(0,𝑛−(𝑁 - 𝑚))<br>max(𝑥) = min(𝑛,𝑚) | $\frac{\binom{m}{x} \binom{N - m}{n - x}}{\binom{N}{n}}$ | $\frac{nm}{N}$   | $\frac{nm(N - m)(N - n)}{N^2(N - 1)}$ |
 
 - Ber(𝑝) = B($1$,𝑝)
-- n → ∞ → B(𝑛,𝑝) ≅ Poi(λ)
+- B(𝑛,𝑝) ≅ Poi(λ) iff $n → ∞, p → 0, np → λ$ 
 - Geo(𝑝) = NB($1$,𝑝)
 
 ### Continuous Probability Distribution
