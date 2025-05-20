@@ -23,7 +23,7 @@ Deviation
 - $E[X] = \sum_{x:p(x)>0}xp(x)$
   - $E[aX+bY+c] = aE[X] + bE[Y] + c$
 - $Var(X) = σ^2 = E[(𝑋 - E[𝑋])^2] = E[𝑋^2] - E[𝑋]^2$
-  - $Var(aX+bY+c) = a^2Var(X) + b^2Var(Y)$ if X and Y are independent
+  - $Var(aX+bY+c) = a^2Var(X) + b^2Var(Y)$ if $X$ and $Y$ are independent
 
 ### Continuous RV
 - PDF(Probability Density Function): $\int_a^b f(x)dx = P(a≤X≤b) = P(a<X<b), f(x) ≥ 0$
@@ -31,7 +31,7 @@ Deviation
 - $E[X] = \sum_{x:p(x)>0}xp(x)$
   - $E[aX+bY+c] = aE[X] + bE[Y] + c$
 - $Var(X) = σ^2 = E[(𝑋 - E[𝑋])^2] = E[𝑋^2] - E[𝑋]^2$
-  - $Var(aX+bY+c) = a^2Var(X) + b^2Var(Y)$ if X and Y are independent
+  - $Var(aX+bY+c) = a^2Var(X) + b^2Var(Y)$ if $X$ and $Y$ are independent
 
 
 ## 1.2 Probability Distribution
@@ -46,7 +46,7 @@ Deviation
 | Hypergeometric<br>𝑋∼Hypergeo(𝑛,𝑁,𝑚)| Sample without replacement<br>min(𝑥) = max(0,𝑛−(𝑁 - 𝑚))<br>max(𝑥) = min(𝑛,𝑚) | $\frac{\binom{m}{x} \binom{N - m}{n - x}}{\binom{N}{n}}$ | $\frac{nm}{N}$   | $\frac{nm(N - m)(N - n)}{N^2(N - 1)}$ |
 
 - Ber(𝑝) = B($1$,𝑝)
-- B(𝑛,𝑝) ≈ Pois(λ) iff $n → ∞$, $p → 0$, $np → λ$ 
+- B(𝑛,𝑝) ≈ Pois(λ=𝑛𝑝) iff $n → ∞$, $p → 0$, $np → λ$ 
 - Geo(𝑝) = NB($1$,𝑝)
 
 ### Continuous Probability Distribution
