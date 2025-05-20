@@ -14,15 +14,24 @@
 - $P(E|F) = \frac{P(EF)}{P(F)} = \frac{P(EF)}{P(EF) + P(EF^c)} = \frac{P(F|E)P(E)}{P(EF) + P(EF^c)}$
 - $P(E|F) = P(E)P(F) → E$ is independent of $F$
 
+Deviation
 
 ## 1.1 Random Variable
 ### Discrete RV
-- PMF(Probability Mass Function): $p(x) = P(X=x)$
-- $E[𝑋] = \sum_{𝑥:𝑝(𝑥)>0}𝑥𝑝(𝑥)$
-- $Var(𝑋) = E[(𝑋 - E[𝑋])^2] = E[𝑋^2] - E[𝑋]^2$
+- PMF(Probability Mass Function): $p(x) = P(X=x) ≥ 0$
+  - $\sum_{x}p(x) = 1$
+- $E[X] = \sum_{x:p(x)>0}xp(x)$
+  - $E[aX+bY+c] = aE[X] + bE[Y] + c$
+- $Var(X) = σ^2 = E[(𝑋 - E[𝑋])^2] = E[𝑋^2] - E[𝑋]^2$
+  - $Var(aX+bY+c) = a^2Var(X) + b^2Var(Y)$ if X and Y are independent
 
 ### Continuous RV
-- PDF(Probability Density Function): $∫_a^b f(x) = P(a≤X≤b) = P(a<X<b)$   
+- PDF(Probability Density Function): $\int_a^b f(x)dx = P(a≤X≤b) = P(a<X<b), f(x) ≥ 0$
+  - $\int_{-∞}^{∞}f(x)dx = 1$ 
+- $E[X] = \sum_{x:p(x)>0}xp(x)$
+  - $E[aX+bY+c] = aE[X] + bE[Y] + c$
+- $Var(X) = σ^2 = E[(𝑋 - E[𝑋])^2] = E[𝑋^2] - E[𝑋]^2$
+  - $Var(aX+bY+c) = a^2Var(X) + b^2Var(Y)$ if X and Y are independent
 
 
 ## 1.2 Probability Distribution
