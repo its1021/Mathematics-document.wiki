@@ -22,7 +22,7 @@ Deviation
   - $\sum_{x}p(x) = 1$
 - $E[X] = \sum_{x:p(x)>0}xp(x)$
   - $E[aX+bY+c] = aE[X] + bE[Y] + c$
-- $Var(X) = σ^2 = E[(𝑋 - E[𝑋])^2] = E[𝑋^2] - E[𝑋]^2$
+- $Var(X) = SD(X)^2 = E[(𝑋 - E[𝑋])^2] = E[𝑋^2] - E[𝑋]^2$
   - $Var(aX+bY+c) = a^2Var(X) + b^2Var(Y)$ if $X$ and $Y$ are independent
 
 ### Continuous RV
