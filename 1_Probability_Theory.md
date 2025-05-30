@@ -15,11 +15,13 @@
 - $P(E|F) = P(E)P(F) → E$ is independent of $F$
 
 
+### Property
+- Expectation(Mean)
 $E[a]=a, E[aX+bY+c] = aE[X] + bE[Y] + c$
-Var(X)≥0
+- Variance: Var(X)≥0
 $Var(a)=0, Var(aX+bY+c) = a^2Var(X) + b^2Var(Y)$ if $X$ and $Y$ are independent
 
-Standard Deviation σ = X-E[X]
+- Standard Deviation σ = X-E[X]
 
 ## 1.1 Random Variable
 ### Discrete RV
@@ -51,11 +53,14 @@ Standard Deviation σ = X-E[X]
 | Poisson<br>𝑋∼Pois($\lambda$)   | Number of arrivals<br>$x = 0,1,2,\dots$    | $\frac{e^{-\lambda} \lambda^x}{x!}$<br>$p(k+1) = \frac{\lambda}{k+1}p(k)$       | $\lambda$    | $\lambda$          |
 | Geometric<br>𝑋∼Geo($p$) | Trials to 1st success<br>$x = 1,2,\dots$   | $(1 - p)^{x - 1} p$                       | $\frac{1}{p}$ | $\frac{1 - p}{p^2}$ |
 | Negative Binomial<br>𝑋∼NB($r,p$)| Trials to $𝑟$-th success<br>$x ≥ r$ | $\binom{x - 1}{r - 1} p^r (1 - p)^{x - r}$ | $\frac{r}{p}$ | $\frac{r(1 - p)}{p^2}$ |
-| Hypergeometric<br>𝑋∼Hypergeo($n,N,m$)| Sample without replacement<br>min(𝑥) = max(0,𝑛−(𝑁 - 𝑚))<br>max(𝑥) = min(𝑛,𝑚) | $\frac{\binom{m}{x} \binom{N - m}{n - x}}{\binom{N}{n}}$ | $\frac{nm}{N}$   | $\frac{nm(N - m)(N - n)}{N^2(N - 1)}$ |
+| Hypergeometric<br>𝑋∼Hypergeo($n,N,m$)| Selection without replacement in m marked group in N sample<br>min(𝑥) = max(0,𝑛−(𝑁 - 𝑚))<br>max(𝑥) = min(𝑛,𝑚) | $\frac{\binom{m}{x} \binom{N - m}{n - x}}{\binom{N}{n}}$ | $\frac{nm}{N}$   | $E[X][\frac{(n-1)(m-1)}{N-1}+1-E[X]]$<br>$= \frac{nm}{N}[\frac{(n-1)(m-1)}{N-1}+1-\frac{nm}{N}]$<br>$= \frac{nm(N - m)(N - n)}{N^2(N - 1)}$ |
 
-- Ber(𝑝) = B($1$,𝑝)
-- B(𝑛,𝑝) ≈ Pois(λ=𝑛𝑝) iff $n → ∞$, $p → 0$, $np → λ$ 
-- Geo(𝑝) = NB($1$,𝑝)
+- $Ber(𝑝) = B(1,p)$
+- $B(𝑛,𝑝) ≈ Pois(λ=𝑛𝑝)$ iff $n → ∞, p → 0, np → λ$
+- $Geo(𝑝) = NB(1,p)$
+- $Hypergeo(n,N,m)  ≈ B(n,p)$ for success of selection m with replacement if $p= \frac{m}{n}$ , $m$ and $N$ are large in relation to $n$ and $x$
+
+
 
 ### Continuous Probability Distribution
 | Distribution         | Values of $x$                               | $f(x)$                                      | $E[X]$        | $Var(X)$          |
